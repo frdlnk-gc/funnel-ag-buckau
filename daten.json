@@ -1,0 +1,127 @@
+{
+ "firma": "Agrargenossenschaft Buckau",
+ "stelle": "Mitarbeiter im Ackerbau (m/w/d)",
+ "ort": "Buckautal",
+ "plz": "14793",
+ "branche": "landwirtschaft",
+ "stelle_id": 1513,
+ "farbe_primary": "#265E1F",
+ "farbe_secondary": "#5DA12F",
+ "region_badge": "Buckautal & Umgebung",
+ "benefit_top": "Moderner Maschinenpark",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Moderner Maschinenpark: 3× Fendt 728 mit FendtONE, Claas Lexion 7700 mit MacDon-Schneidwerk, Horsch Leeb 12 TD",
+  "Digitale Landtechnik: Agrarmonitor, teilflächenspezifische Aussaat und Düngung",
+  "Gestaltungsspielraum bei der Arbeit und bei der Umsetzung der regenerativen Landwirtschaft",
+  "Flache Hierarchien und freundliches Arbeitsklima",
+  "Getränke-Flatrate"
+ ],
+ "aufgaben": [
+  "Du übernimmst die Aussaat, inklusive teilflächenspezifischer Technik und Direktsaat",
+  "Pflanzenschutzmaßnahmen über unsere vielfältige Fruchtfolge hinweg",
+  "Du bist bei der Ernte von Getreide, Sonnenblumen, Erbsen und Körnermais im Einsatz",
+  "Teilflächenspezifische Düngung mit Precision Farming und Agrarmonitor",
+  "Du bedienst und pflegst unseren modernen Maschinenpark (u. a. Fendt 728 mit FendtONE, Claas Lexion 7700, Horsch Leeb 12 TD)",
+  "Betrieb unserer eigenen Körnermaistrocknung",
+  "Du gestaltest unsere regenerativen Anbaumethoden mit und entwickelst sie weiter"
+ ],
+ "anforderung": "Du hast Erfahrung in der Landwirtschaft, idealerweise eine abgeschlossene landwirtschaftliche Ausbildung, und gehst sicher mit modernen landwirtschaftlichen Maschinen um. Du hast einen gültigen Pflanzenschutzschein (oder bist bereit, ihn zu erwerben) und den Führerschein Klasse B und T. Digitale Landtechnik und regenerative Anbaumethoden interessieren dich, du arbeitest zuverlässig, selbstständig und im Team.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landwirt / landwirtschaftliche Ausbildung",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Meister / Techniker",
+     "icon": "🏅"
+    },
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Erfahrung in der Landwirtschaft",
+   "icon": "🚜",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B und T",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nur Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1991",
+    "label": "gegründet"
+   }
+  ],
+  "text": "Die Agrargenossenschaft Buckau eG aus Buckautal besteht seit 1991. Im Ackerbau setzt sie auf moderne Landtechnik, digitale Hilfsmittel und regenerative Anbaumethoden, mit vielfältiger Fruchtfolge aus Getreide, Sonnenblumen, Erbsen und Körnermais."
+ },
+ "kunde_tab": "155 Agrargenossenschaft Buckau",
+ "quelle": "https://ag-buckau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-aussaat-windraeder.jpg",
+ "bilder": [
+  "img/portal/lp-01-maehdrescher.jpg",
+  "img/portal/lp-02-ernte-ueberladen.jpg",
+  "img/portal/lp-03-horsch-drille.jpg",
+  "img/portal/lp-04-abendrot.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Buckautal (14793)"
+ },
+ "meta_geo": [
+  "Buckauer Straße 22c, 14793 Buckautal"
+ ]
+}
